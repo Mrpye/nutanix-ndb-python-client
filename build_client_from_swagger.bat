@@ -1,0 +1,1 @@
+java -jar swagger-codegen-cli.jar generate -i ./swagger_api_scheme/swagger_ndb.json  -l python -o ndb_client
