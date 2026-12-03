@@ -16,7 +16,23 @@ The same Swagger document can be used with Swagger Codegen to generate clients f
 
 ## API coverage
 
-The generated client includes APIs for databases, database servers and physical clusters, clones, time machines, snapshots, profiles, SLAs, alerts, operations, tags, clusters, and NDB resources. The `swagger_client` package also exports the associated API models.
+The `swagger_client` package exports API classes and associated models. Each resource guide lists its generated methods and includes a read-only example:
+
+| Resource | Guide |
+| --- | --- |
+| Databases | [Databases](./docs/databases.md) |
+| Time Machines | [Time Machines](./docs/time-machines.md) |
+| Snapshots | [Snapshots](./docs/snapshots.md) |
+| Clones | [Clones](./docs/clones.md) |
+| Profiles | [Profiles](./docs/profiles.md) |
+| Database Servers | [Database Servers](./docs/database-servers.md) |
+| Database Server Physical Clusters | [Database Server Physical Clusters](./docs/database-server-physical-clusters.md) |
+| SLAs | [SLAs](./docs/slas.md) |
+| Operations | [Operations](./docs/operations.md) |
+| Alerts | [Alerts](./docs/alerts.md) |
+| NDB Resources | [NDB Resources](./docs/ndb-resources.md) |
+| Tags | [Tags](./docs/tags.md) |
+| Clusters | [Clusters](./docs/clusters.md) |
 
 ## Requirements
 
